@@ -1,0 +1,10 @@
+base_url: https://oatd.org
+search_url: https://oatd.org/search?q=*
+target_count: 5000
+concurrency: 10
+max_retries: 3
+timeout: 30
+delay_range: [1, 3]
+output_path: output/theses.jsonl
+proxy: null
+user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
